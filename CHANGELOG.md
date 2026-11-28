@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v1.17.2 (2026-11-28)
+
+### Documentation
+
+- **ai**: Fix MTEB bare url and uv.lock
+  ([`764ed53`](https://github.com/ksm-aiot-upnvj/learning/commit/764ed5359e0804e01a8c5db11e655c96977c7e7a))
+
+
 ## v1.17.1 (2026-11-28)
 
 ### Documentation
