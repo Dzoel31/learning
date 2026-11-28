@@ -6,7 +6,7 @@ Deadline: 2 Minggu (12 Desember 2026)
 - Referensi RAG: [TabRAG](https://github.com/Dzoel31/TabRAG)
 - Referensi MCP: [Hands-on MCP](https://ksm-aiot-upnvj.github.io/learning/hands-on/mcp-sensor/)
 
-Kalian bisa menjalankan dan mempelajari referensi RAG dan MCP di laptop masing-masing.
+Kalian bisa menjalankan dan mempelajari referensi RAG dan MCP di laptop masing-masing. Jika kalian menjalankan TabRAG, kalian bisa menggunakan Qdrant sebagai alternatif dari ElasticSearch. 
 
 ## Tujuan
 
@@ -74,7 +74,9 @@ Untuk mengatur alur pemanggilannya, kalian bisa memilih salah satu pola orkestra
 
 ## Batas cakupan
 
-Jaga proyek tetap kecil dan selesai. Pilih satu pengguna, satu masalah utama, satu sumber konteks, dan satu alur yang bisa didemokan. Fokus pada jawaban yang benar sumbernya dan aplikasi yang bisa dijalankan ulang. Fine-tuning tidak wajib menjadi bagian aplikasi akhir. Jika kalian mencoba fine-tuning, bisa dicatat sebagai eksperimen tambahan.
+Jaga cakupan proyek tetap kecil agar selesai tepat waktu. Cukup pilih satu jenis pengguna, satu masalah utama, satu sumber konteks (dokumen atau data), dan satu alur utama yang bisa didemokan.
+
+Aplikasi yang kalian buat intinya bisa berjalan lancar dan menjawab permasalahan yang kalian pilih. Kalian tidak perlu sampai melakukan *fine-tuning* model (namun jika tetap ingin mencoba *fine-tuning* sebagai eksperimen tambahan, diperbolehkan).
 
 ## Demo yang perlu disiapkan
 
@@ -88,14 +90,14 @@ Penggunaan AI diperbolehkan; mentee tetap perlu memahami dan memeriksa hasil yan
 
 ## Pengumpulan
 
-Kumpulkan proyek di repo GitHub pribadi masing-masing. Jika repo bersifat privat, undang mentor/reviewer sebagai collaborator. Cantumkan link repo yang akan dinilai ke grup pembelajaran.
+Kumpulkan proyek di repo GitHub pribadi masing-masing. Jika repo bersifat privat, undang mentor/reviewer sebagai collaborator. Cantumkan link repo proyek kalian ke grup pembelajaran.
 
 Repo harus berisi:
 
 - README dengan masalah yang dipilih, cara setup, cara menjalankan, dan contoh pertanyaan.
 - Kode serta data contoh yang diperlukan untuk menjalankan demo.
 - `.env.example` yang mencantumkan nama variabel tanpa secret.
-- `.gitignore` yang mengecualikan `.env` dan file rahasia.
+- `.gitignore` yang mengecualikan `.env` dan file sensitif.
 
 Jangan mengunggah API key, password, atau kredensial lain ke GitHub.
 
