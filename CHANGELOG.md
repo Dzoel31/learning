@@ -2,6 +2,17 @@
 
 <!-- version list -->
 
+## v1.17.1 (2026-11-28)
+
+### Documentation
+
+- **ai**: Rephrase project scope and add Qdrant as Elasticsearch alternative
+  ([`2cb05a0`](https://github.com/ksm-aiot-upnvj/learning/commit/2cb05a0f274c38451c489f3c8eb9369c025d1cbf))
+
+- **ai**: Simplify project scope wording
+  ([`2417b3f`](https://github.com/ksm-aiot-upnvj/learning/commit/2417b3f27b23959603fd1cbe605e33bfa8e2f6d1))
+
+
 ## v1.17.0 (2026-11-28)
 
 ### Features
