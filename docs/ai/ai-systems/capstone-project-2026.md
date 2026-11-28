@@ -29,7 +29,7 @@ Contoh hasil yang diharapkan:
 - Jika informasi tidak ditemukan, AI mengatakannya dengan jelas.
 
 Model Embedding: `google/embeddinggemma-2`, `sentence-transformers/all-MiniLM-L6-v2`, atau model embedding lain yang tersedia di Hugging Face. <br>
-MTEB: https://mteb-leaderboard.hf.space/benchmark/MTEB-Multilingual-v2.
+MTEB: [Leaderboard MTEB](https://mteb-leaderboard.hf.space/benchmark/MTEB-Multilingual-v2) menyediakan ranking model embedding yang bisa dijadikan referensi. <br>
 
 Pastikan laptop kalian bisa menjalankan model embedding yang dipilih.
 
