@@ -74,7 +74,7 @@ Untuk mengatur alur pemanggilannya, kalian bisa memilih salah satu pola orkestra
 
 ## Batas cakupan
 
-Jaga cakupan proyek tetap kecil agar selesai tepat waktu. Cukup pilih satu jenis pengguna, satu masalah utama, satu sumber konteks (dokumen atau data), dan satu alur utama yang bisa didemokan.
+Jaga cakupan proyek tetap kecil agar selesai tepat waktu. Cukup pilih satu masalah utama, satu sumber konteks (dokumen atau data), dan satu alur utama yang bisa didemokan.
 
 Aplikasi yang kalian buat intinya bisa berjalan lancar dan menjawab permasalahan yang kalian pilih. Kalian tidak perlu sampai melakukan *fine-tuning* model (namun jika tetap ingin mencoba *fine-tuning* sebagai eksperimen tambahan, diperbolehkan).
 
